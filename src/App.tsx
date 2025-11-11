@@ -64,6 +64,11 @@ function Cadeaux() {
       famille: 'Garcia',
       enfant: true,
     },
+    {
+      nom: 'Félix',
+      famille: 'Prunet',
+      enfant: true,
+    },
   ]);
 
   const [repartitionAdultes, setRepartitionAdultes] = useState<{ donneur: Membre, receveur: Membre }[]>();
